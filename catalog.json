@@ -5,13 +5,13 @@
   "contact": "ZHELEEZ",
   "currency": "₽"
  },
- "updatedAt": "2026-11-17T06:50:57Z",
+ "updatedAt": "2026-12-11T11:55:04Z",
  "products": [
   {
    "id": "CA017EE5-7047-4A4F-B3C3-C378BA6CEF42",
    "name": "canada goose куртка",
    "price": 3000,
-   "qty": 0,
+   "qty": 1,
    "sizes": [
     {
      "label": "S",
@@ -50,7 +50,7 @@
    "id": "9D7ADDC5-5DAA-42B9-A37D-7BE0C4532027",
    "name": "cp company куртка",
    "price": 3600,
-   "qty": 0,
+   "qty": 1,
    "sizes": [],
    "details": "",
    "photo": "photos/F0047A61-115F-412C-ACD7-BF6F42DD29A7.jpg",
@@ -61,11 +61,11 @@
    "id": "03706378-A345-4912-8C98-ABF741B80288",
    "name": "LV браслет",
    "price": 1800,
-   "qty": 9,
+   "qty": 8,
    "sizes": [
     {
      "label": "ONE-SIZE",
-     "qty": null
+     "qty": 8
     }
    ],
    "details": "Металл,прочный ремешок",
@@ -76,12 +76,12 @@
   {
    "id": "D96A429A-6019-4AC3-907A-E801542EE963",
    "name": "Valentino браслет",
-   "price": 1800,
-   "qty": 2,
+   "price": 2200,
+   "qty": 5,
    "sizes": [
     {
      "label": "ONE-SIZE",
-     "qty": null
+     "qty": 5
     }
    ],
    "details": "Металл,прочная нить",
@@ -108,7 +108,7 @@
    "sizes": [
     {
      "label": "M",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "трикотаж",
@@ -124,7 +124,7 @@
    "sizes": [
     {
      "label": "М",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "100% хлопок",
@@ -136,11 +136,11 @@
    "id": "28D94E3E-85A0-4309-94B5-BC5D582C0E3B",
    "name": "футболка Carteiz",
    "price": 900,
-   "qty": 1,
+   "qty": 0,
    "sizes": [
     {
      "label": "М",
-     "qty": null
+     "qty": 0
     }
    ],
    "details": "100% хлопок",
@@ -156,7 +156,7 @@
    "sizes": [
     {
      "label": "М",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "100% хлопок",
@@ -172,7 +172,7 @@
    "sizes": [
     {
      "label": "M",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "100% пух,бирки бьются,натуральная шерсть",
@@ -188,11 +188,11 @@
    "sizes": [
     {
      "label": "41",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "43",
-     "qty": null
+     "qty": 3
     }
    ],
    "details": "100% и натуральная кожа",
@@ -204,11 +204,11 @@
    "id": "6479D6BB-560F-44BC-90CC-808EF71ED8A5",
    "name": "Maison Margiela navy",
    "price": 11900,
-   "qty": 2,
+   "qty": 1,
    "sizes": [
     {
      "label": "43",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "100% кожа и натуральная замша",
@@ -220,27 +220,27 @@
    "id": "17808940-D1B0-44CB-98D9-D1EB1FFA1325",
    "name": "Maison Margiela black",
    "price": 10500,
-   "qty": 14,
+   "qty": 12,
    "sizes": [
     {
      "label": "41",
-     "qty": null
+     "qty": 2
     },
     {
      "label": "42",
-     "qty": null
-    },
-    {
-     "label": "43",
-     "qty": null
-    },
-    {
-     "label": "44",
-     "qty": null
+     "qty": 2
     },
     {
      "label": "45",
-     "qty": null
+     "qty": 1
+    },
+    {
+     "label": "43",
+     "qty": 7
+    },
+    {
+     "label": "44",
+     "qty": 1
     }
    ],
    "details": "100% кожа и натуральная замша",
@@ -256,7 +256,7 @@
    "sizes": [
     {
      "label": "45",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "Натуральная замша",
@@ -272,15 +272,15 @@
    "sizes": [
     {
      "label": "42",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "43",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "45",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "Натуральная замша",
@@ -296,7 +296,7 @@
    "sizes": [
     {
      "label": "43",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "100% хлопок",
@@ -312,19 +312,19 @@
    "sizes": [
     {
      "label": "41",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "42",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "43",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "45",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "Натуральная замша",
@@ -339,12 +339,8 @@
    "qty": 1,
    "sizes": [
     {
-     "label": "ONE",
-     "qty": null
-    },
-    {
-     "label": "SIZE",
-     "qty": null
+     "label": "ONE-SIZE",
+     "qty": 1
     }
    ],
    "details": "натуральная кожа,аккуратные швы,фурнитура металл",
@@ -356,23 +352,19 @@
    "id": "4BA78B3E-F6D4-430A-9B20-FAC5B7C264D8",
    "name": "Ugg lowmel",
    "price": 7000,
-   "qty": 4,
+   "qty": 1,
    "sizes": [
     {
      "label": "37",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "38",
-     "qty": null
-    },
-    {
-     "label": "39",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "40",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "100% мех,натуральная замша",
@@ -384,23 +376,23 @@
    "id": "39003117-6988-42A1-B2BA-0D431F1413E8",
    "name": "Ugg lowmel",
    "price": 7000,
-   "qty": 4,
+   "qty": 3,
    "sizes": [
     {
      "label": "37",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "38",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "39",
-     "qty": null
+     "qty": 1
     },
     {
      "label": "40",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "100% мех,натуральная замша",
@@ -416,13 +408,257 @@
    "sizes": [
     {
      "label": "43",
-     "qty": null
+     "qty": 1
     }
    ],
    "details": "100% кожа и натуральная замша",
-   "photo": "photos/4816C99B-97C6-4AF1-8A78-0AB9D7B286EF.jpg",
+   "photo": "photos/AB0EBB1B-7487-437D-AD25-C370830A8987.jpg",
    "restock": null,
    "createdAt": "2026-11-16T14:09:58Z"
+  },
+  {
+   "id": "E4FA1030-7282-4CAB-B7E5-32E48DD82D8F",
+   "name": "Maison Margiela Replica",
+   "price": 12000,
+   "qty": 1,
+   "sizes": [
+    {
+     "label": "43",
+     "qty": 1
+    }
+   ],
+   "details": "Максимальный батч, 100% кожа и замша",
+   "photo": "photos/58766612-5052-40C2-9624-AE6C3DFAAFE9.jpg",
+   "restock": null,
+   "createdAt": "2026-11-22T19:01:24Z"
+  },
+  {
+   "id": "FB737AED-B361-4D4F-94AF-681466647F75",
+   "name": "Ugg tasman",
+   "price": 7800,
+   "qty": 4,
+   "sizes": [
+    {
+     "label": "41",
+     "qty": 1
+    },
+    {
+     "label": "43",
+     "qty": 2
+    },
+    {
+     "label": "44",
+     "qty": 1
+    }
+   ],
+   "details": "Натуральная замша и мех",
+   "photo": "photos/2B470B45-C1B2-4918-87F6-D8C177DA2D7E.jpg",
+   "restock": null,
+   "createdAt": "2026-12-06T20:10:19Z"
+  },
+  {
+   "id": "C164D795-9061-4084-82B9-B93D63A74890",
+   "name": "Ugg Neumel",
+   "price": 9000,
+   "qty": 4,
+   "sizes": [
+    {
+     "label": "41",
+     "qty": 1
+    },
+    {
+     "label": "43",
+     "qty": 2
+    },
+    {
+     "label": "44",
+     "qty": 1
+    }
+   ],
+   "details": "Рабочая технология GoreTex, натуральный мех и замша",
+   "photo": "photos/13B05156-955D-4E51-9873-53CB137717D3.jpg",
+   "restock": null,
+   "createdAt": "2026-12-06T20:17:46Z"
+  },
+  {
+   "id": "F088E6F5-1966-43D4-9816-21817834B695",
+   "name": "Ugg Tasman girl",
+   "price": 7500,
+   "qty": 3,
+   "sizes": [
+    {
+     "label": "37",
+     "qty": 1
+    },
+    {
+     "label": "38",
+     "qty": 1
+    },
+    {
+     "label": "39",
+     "qty": 1
+    }
+   ],
+   "details": "Натуральный мех и замша",
+   "photo": "photos/C429C50D-147B-41A0-A2F6-870FD59812A3.jpg",
+   "restock": null,
+   "createdAt": "2026-12-06T20:28:44Z"
+  },
+  {
+   "id": "6A8E595E-C7BA-411D-81D2-8A4E817E2855",
+   "name": "Ugg Tasman man",
+   "price": 7500,
+   "qty": 3,
+   "sizes": [
+    {
+     "label": "41",
+     "qty": 1
+    },
+    {
+     "label": "43",
+     "qty": 1
+    },
+    {
+     "label": "44",
+     "qty": 1
+    }
+   ],
+   "details": "Натуральный мех и замша",
+   "photo": "photos/BB476D71-5269-46F5-938E-78E50B54452B.jpg",
+   "restock": null,
+   "createdAt": "2026-12-06T20:30:40Z"
+  },
+  {
+   "id": "B5A9ACE9-FF7F-48DE-B6CD-BC289AD24F3D",
+   "name": "Ugg Tasman girl",
+   "price": 7500,
+   "qty": 3,
+   "sizes": [
+    {
+     "label": "40.5",
+     "qty": 1
+    },
+    {
+     "label": "39",
+     "qty": 1
+    },
+    {
+     "label": "37",
+     "qty": 1
+    }
+   ],
+   "details": "Натуральный мех и замша",
+   "photo": "photos/C985370B-4EF8-408B-9DF4-0F76684C261B.jpg",
+   "restock": null,
+   "createdAt": "2026-12-06T20:32:36Z"
+  },
+  {
+   "id": "04B19390-34F8-4929-85D4-8BB131B6A094",
+   "name": "Maison Margiela replica",
+   "price": 11700,
+   "qty": 1,
+   "sizes": [
+    {
+     "label": "43",
+     "qty": 1
+    }
+   ],
+   "details": "Натуральна кожа и замша",
+   "photo": "photos/671F70E6-7E20-4A52-9924-5D94AC30125A.jpg",
+   "restock": null,
+   "createdAt": "2026-12-06T20:34:25Z"
+  },
+  {
+   "id": "D8407D14-4941-44E1-93AF-F519622C4DA3",
+   "name": "Maison Margiela Replica",
+   "price": 11500,
+   "qty": 0,
+   "sizes": [
+    {
+     "label": "43",
+     "qty": 0
+    }
+   ],
+   "details": "Натуральная кожа и замша",
+   "photo": "photos/2575AC14-1D60-4175-BC0D-EE1ECFCD79C4.jpg",
+   "restock": null,
+   "createdAt": "2026-12-06T20:36:10Z"
+  },
+  {
+   "id": "AC21DBE3-6D6D-4E25-8A65-75F0A724102C",
+   "name": "Браслет Valentino",
+   "price": 1800,
+   "qty": 5,
+   "sizes": [
+    {
+     "label": "ONE-SIZE",
+     "qty": 5
+    }
+   ],
+   "details": "Прочная нитка,металл",
+   "photo": "photos/40A243E6-0A94-4C7D-BF3D-B996A1AF1398.jpg",
+   "restock": null,
+   "createdAt": "2026-12-06T20:39:50Z"
+  },
+  {
+   "id": "7C80F812-F0FE-4003-B2A6-0315EA57BE07",
+   "name": "Аксессуар на браслет Whoop",
+   "price": 500,
+   "qty": 14,
+   "sizes": [
+    {
+     "label": "2",
+     "qty": null
+    },
+    {
+     "label": "BITCOIN/2",
+     "qty": null
+    },
+    {
+     "label": "FOOTBALL/2",
+     "qty": null
+    },
+    {
+     "label": "BASKETBALL/2",
+     "qty": null
+    },
+    {
+     "label": "CAR/2",
+     "qty": null
+    },
+    {
+     "label": "HEART/2",
+     "qty": null
+    },
+    {
+     "label": "GOLF/2",
+     "qty": null
+    },
+    {
+     "label": "PADEL",
+     "qty": null
+    }
+   ],
+   "details": "Металл",
+   "photo": "photos/E7BBF67D-A6E9-46FA-91C0-EC922845B1B0.jpg",
+   "restock": null,
+   "createdAt": "2026-12-06T20:42:38Z"
+  },
+  {
+   "id": "44EE340E-1DEB-48A0-986E-6624E0D84C1B",
+   "name": "Браслет Whoop",
+   "price": 3400,
+   "qty": 2,
+   "sizes": [
+    {
+     "label": "БЕЛАЙ/ЧЕРНЫЙ/СИНИЙ",
+     "qty": null
+    }
+   ],
+   "details": "Металл, прочный браслет",
+   "photo": "photos/D362CD34-9011-4FFE-A505-D8B1E2C05CCF.jpg",
+   "restock": null,
+   "createdAt": "2026-12-06T20:46:07Z"
   }
  ],
  "upcoming": []
