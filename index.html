@@ -75,8 +75,6 @@
   .price { font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; }
   .sizes { display: flex; flex-wrap: wrap; gap: 4px; }
   .sz { min-width: 28px; padding: 3px 7px; text-align: center; border-radius: 8px; background: #2c2c2c; font-size: 11px; font-weight: 600; }
-  .sz.off { background: none; border: 1px solid var(--line); color: #777; text-decoration: line-through; }
-  .sz sup { font-size: 8px; color: var(--mute); margin-left: 2px; }
   .st { align-self: flex-start; padding: 4px 10px; border-radius: 10px; background: var(--fg); color: #000; font-size: 11px; font-weight: 600; }
   .st.o { background: #2c2c2c; color: var(--mute); }
 
@@ -140,13 +138,16 @@ let DATA = null, filter = 'all', cur = '₽';
 const money = v => Math.round(v).toLocaleString('ru-RU').replace(/ |\s/g, ' ') + ' ' + cur;
 const plural = (n, a, b, c) => { const d = n % 10, h = n % 100; return (d === 1 && h !== 11) ? a : (d >= 2 && d <= 4 && !(h >= 12 && h <= 14)) ? b : c; };
 
-function sizesHtml(sizes, allOff) {
-  if (!sizes || !sizes.length) return '';
-  return '<div class="sizes">' + sizes.map(s => {
-    const off = allOff || s.qty === 0;
-    const q = (!off && s.qty > 0) ? `<sup>${s.qty}</sup>` : '';
-    return `<span class="sz${off ? ' off' : ''}">${esc(s.label)}${q}</span>`;
-  }).join('') + '</div>';
+function hasStock(p) {
+  return p.inStock ?? (p.qty > 0);
+}
+
+function sizesHtml(sizes) {
+  const visible = (sizes || []).filter(size => size.qty !== 0);
+  if (!visible.length) return '';
+  return '<div class="sizes">' + visible.map(size =>
+    `<span class="sz">${esc(size.label)}</span>`
+  ).join('') + '</div>';
 }
 
 function img(photo, alt) {
@@ -159,10 +160,10 @@ function isNew(p) {
   return p.createdAt && (Date.now() - new Date(p.createdAt)) / 864e5 <= NEW_DAYS;
 }
 
-function statusHtml(p) {
+function statusHtml(p, sizes) {
   if (p.kind === 'upcoming') return `<div class="st o">Ожидается ${fmtDate(p.date)}</div>`;
-  if (p.qty > 0) {
-    let s = `<div class="st">${p.qty} шт.</div>`;
+  if (hasStock(p)) {
+    let s = sizes ? '' : '<div class="st">В наличии</div>';
     if (p.restock) s += `<div class="st o">Пополнение ${fmtDate(p.restock.date)}</div>`;
     return s;
   }
@@ -172,7 +173,8 @@ function statusHtml(p) {
 }
 
 function card(p) {
-  const out = p.kind !== 'upcoming' && p.qty === 0;
+  const out = p.kind !== 'upcoming' && !hasStock(p);
+  const sizes = out ? '' : sizesHtml(p.sizes);
   let tag = '';
   if (p.kind === 'upcoming') tag = '<span class="tag dark">Скоро</span>';
   else if (out) tag = '<span class="tag dark">Нет в наличии</span>';
@@ -182,8 +184,8 @@ function card(p) {
     <div class="body">
       <div class="name">${esc(p.name)}</div>
       <div class="price">${p.price ? money(p.price) : '—'}</div>
-      ${sizesHtml(p.sizes, out)}
-      ${statusHtml(p)}
+      ${sizes}
+      ${statusHtml(p, sizes)}
     </div>
   </button>`;
 }
@@ -196,8 +198,8 @@ function section(title, items) {
 
 function render() {
   const P = DATA.products.map(p => ({...p, kind: 'product'}));
-  const inStock = P.filter(p => p.qty > 0).sort((a, b) => (b.createdAt || '').localeCompare(a.createdAt || ''));
-  const out = P.filter(p => p.qty === 0);
+  const inStock = P.filter(hasStock).sort((a, b) => (b.createdAt || '').localeCompare(a.createdAt || ''));
+  const out = P.filter(p => !hasStock(p));
   const restock = out.filter(p => p.restock).sort((a, b) => a.restock.date.localeCompare(b.restock.date));
   const gone = out.filter(p => !p.restock);
   const upcoming = DATA.upcoming.map(p => ({...p, kind: 'upcoming'}));
@@ -221,7 +223,6 @@ function render() {
   }
   $('main').innerHTML = html || '<div class="empty">Здесь пока пусто.</div>';
 
-  const units = inStock.reduce((s, p) => s + p.qty, 0);
   $('stats').textContent = P.length + ' ' + plural(P.length, 'модель', 'модели', 'моделей') + ' · ' + inStock.length + ' в наличии' + (soonCount ? ' · ' + soonCount + ' скоро' : '');
 }
 
@@ -235,14 +236,16 @@ function find(id) {
 function openSheet(id) {
   const p = find(id);
   if (!p) return;
-  const out = p.kind === 'product' && p.qty === 0;
+  const out = p.kind === 'product' && !hasStock(p);
   const rows = [];
   if (p.kind === 'upcoming') rows.push(['Статус', `Новая модель · ожидается ${fmtDate(p.date)}`]);
-  else rows.push(['Наличие', p.qty > 0 ? `${p.qty} шт.` : 'Нет в наличии']);
-  if (p.sizes && p.sizes.length) rows.push(['Размеры', sizesHtml(p.sizes, out)]);
+  else rows.push(['Наличие', out ? 'Нет в наличии' : 'В наличии']);
+  const sizes = out ? '' : sizesHtml(p.sizes);
+  if (sizes) rows.push(['Размеры', sizes]);
   if (p.restock) {
     rows.push(['Пополнение', fmtDate(p.restock.date)]);
-    if (p.restock.sizes && p.restock.sizes.length) rows.push(['Придут размеры', sizesHtml(p.restock.sizes, false)]);
+    const arrivingSizes = sizesHtml(p.restock.sizes);
+    if (arrivingSizes) rows.push(['Придут размеры', arrivingSizes]);
   }
   const contact = (DATA.shop.contact || '').replace(/^@|^https?:\/\/t\.me\//, '');
   const msg = `Здравствуйте! Интересует: ${p.name}${p.price ? ' — ' + money(p.price) : ''}`;
