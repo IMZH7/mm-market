@@ -5,7 +5,7 @@
   "contact": "ZHELEEZ",
   "currency": "₽"
  },
- "updatedAt": "2026-12-11T12:05:25Z",
+ "updatedAt": "2026-12-11T14:21:30Z",
  "products": [
   {
    "id": "CA017EE5-7047-4A4F-B3C3-C378BA6CEF42",
@@ -33,7 +33,7 @@
    "id": "9D7ADDC5-5DAA-42B9-A37D-7BE0C4532027",
    "name": "cp company куртка",
    "price": 3600,
-   "inStock": true,
+   "inStock": false,
    "sizes": [],
    "details": "",
    "photo": "photos/F0047A61-115F-412C-ACD7-BF6F42DD29A7.jpg",
