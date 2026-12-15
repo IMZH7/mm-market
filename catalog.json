@@ -5,7 +5,7 @@
   "contact": "ZHELEEZ",
   "currency": "₽"
  },
- "updatedAt": "2026-12-13T20:05:52Z",
+ "updatedAt": "2026-12-15T21:13:57Z",
  "products": [
   {
    "id": "CA017EE5-7047-4A4F-B3C3-C378BA6CEF42",
@@ -174,12 +174,8 @@
    "id": "6479D6BB-560F-44BC-90CC-808EF71ED8A5",
    "name": "Maison Margiela navy",
    "price": 11900,
-   "inStock": true,
-   "sizes": [
-    {
-     "label": "43"
-    }
-   ],
+   "inStock": false,
+   "sizes": [],
    "details": "100% кожа и натуральная замша",
    "photo": "photos/920D3E88-1F5D-4A38-9DB4-C0ABFB17C271.jpg",
    "restock": null,
