@@ -5,7 +5,7 @@
   "contact": "ZHELEEZ",
   "currency": "₽"
  },
- "updatedAt": "2026-12-15T21:15:43Z",
+ "updatedAt": "2026-12-15T21:16:47Z",
  "products": [
   {
    "id": "CA017EE5-7047-4A4F-B3C3-C378BA6CEF42",
@@ -547,7 +547,14 @@
    "name": "Браслет Whoop",
    "price": 3400,
    "inStock": true,
-   "sizes": [],
+   "sizes": [
+    {
+     "label": "ЧЕРНЫЙ"
+    },
+    {
+     "label": "СИНИЙ"
+    }
+   ],
    "details": "Металл, прочный браслет",
    "photo": "photos/D362CD34-9011-4FFE-A505-D8B1E2C05CCF.jpg",
    "restock": null,
