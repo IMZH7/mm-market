@@ -5,7 +5,7 @@
   "contact": "ZHELEEZ",
   "currency": "₽"
  },
- "updatedAt": "2026-12-15T21:14:29Z",
+ "updatedAt": "2026-12-15T21:15:43Z",
  "products": [
   {
    "id": "CA017EE5-7047-4A4F-B3C3-C378BA6CEF42",
@@ -514,7 +514,29 @@
    "name": "Аксессуар на браслет Whoop",
    "price": 500,
    "inStock": true,
-   "sizes": [],
+   "sizes": [
+    {
+     "label": "BITCOIN/2"
+    },
+    {
+     "label": "FOOTBALL/2"
+    },
+    {
+     "label": "BASKETBALL/2"
+    },
+    {
+     "label": "CAR/2"
+    },
+    {
+     "label": "HEART/2"
+    },
+    {
+     "label": "GOLF/2"
+    },
+    {
+     "label": "PADEL"
+    }
+   ],
    "details": "Металл",
    "photo": "photos/E7BBF67D-A6E9-46FA-91C0-EC922845B1B0.jpg",
    "restock": null,
