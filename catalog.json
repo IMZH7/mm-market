@@ -5,7 +5,7 @@
   "contact": "ZHELEEZ",
   "currency": "₽"
  },
- "updatedAt": "2026-12-15T21:16:47Z",
+ "updatedAt": "2026-12-15T21:17:19Z",
  "products": [
   {
    "id": "CA017EE5-7047-4A4F-B3C3-C378BA6CEF42",
@@ -548,9 +548,6 @@
    "price": 3400,
    "inStock": true,
    "sizes": [
-    {
-     "label": "ЧЕРНЫЙ"
-    },
     {
      "label": "СИНИЙ"
     }
