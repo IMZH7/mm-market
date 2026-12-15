@@ -5,7 +5,7 @@
   "contact": "ZHELEEZ",
   "currency": "₽"
  },
- "updatedAt": "2026-12-15T21:13:57Z",
+ "updatedAt": "2026-12-15T21:14:29Z",
  "products": [
   {
    "id": "CA017EE5-7047-4A4F-B3C3-C378BA6CEF42",
@@ -141,12 +141,8 @@
    "id": "79680BDD-C9C9-47F3-BEB5-916D89510DA4",
    "name": "кардиган Moncler",
    "price": 6500,
-   "inStock": true,
-   "sizes": [
-    {
-     "label": "M"
-    }
-   ],
+   "inStock": false,
+   "sizes": [],
    "details": "100% пух,бирки бьются,натуральная шерсть",
    "photo": "photos/4BFC9D93-AFA7-4333-93D0-73F4BE5C587A.jpg",
    "restock": null,
