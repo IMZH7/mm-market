@@ -5,7 +5,7 @@
   "contact": "ZHELEEZ",
   "currency": "₽"
  },
- "updatedAt": "2026-12-31T15:37:22Z",
+ "updatedAt": "2026-12-31T15:37:53Z",
  "products": [
   {
    "id": "CA017EE5-7047-4A4F-B3C3-C378BA6CEF42",
@@ -445,9 +445,6 @@
    "sizes": [
     {
      "label": "40.5"
-    },
-    {
-     "label": "39"
     },
     {
      "label": "37"
