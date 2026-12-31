@@ -5,7 +5,7 @@
   "contact": "ZHELEEZ",
   "currency": "₽"
  },
- "updatedAt": "2026-12-19T14:54:04Z",
+ "updatedAt": "2026-12-31T15:37:22Z",
  "products": [
   {
    "id": "CA017EE5-7047-4A4F-B3C3-C378BA6CEF42",
@@ -59,12 +59,8 @@
    "id": "D96A429A-6019-4AC3-907A-E801542EE963",
    "name": "Valentino браслет",
    "price": 2200,
-   "inStock": true,
-   "sizes": [
-    {
-     "label": "ONE-SIZE"
-    }
-   ],
+   "inStock": false,
+   "sizes": [],
    "details": "Металл,прочная нить",
    "photo": "photos/8B0B9E57-A5FE-4AEF-ABF7-7FCB56E8599F.jpg",
    "restock": null,
