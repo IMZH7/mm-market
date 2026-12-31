@@ -5,7 +5,7 @@
   "contact": "ZHELEEZ",
   "currency": "₽"
  },
- "updatedAt": "2026-12-31T15:38:23Z",
+ "updatedAt": "2026-12-31T15:41:24Z",
  "products": [
   {
    "id": "CA017EE5-7047-4A4F-B3C3-C378BA6CEF42",
@@ -540,6 +540,24 @@
    "photo": "photos/D362CD34-9011-4FFE-A505-D8B1E2C05CCF.jpg",
    "restock": null,
    "createdAt": "2026-12-06T20:46:07Z"
+  },
+  {
+   "id": "281EC9A8-D86F-4600-93E4-A346E0BF19E3",
+   "name": "Golden goose ballstar",
+   "price": 10000,
+   "inStock": true,
+   "sizes": [
+    {
+     "label": "42"
+    },
+    {
+     "label": "43"
+    }
+   ],
+   "details": "",
+   "photo": "photos/A9C36013-FD91-4E13-86CE-B6DA6F91F906.jpg",
+   "restock": null,
+   "createdAt": "2026-12-31T15:39:51Z"
   }
  ],
  "upcoming": []
